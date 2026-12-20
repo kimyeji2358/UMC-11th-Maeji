@@ -1,0 +1,6 @@
+import type { ReactNode } from "react";
+import { GuestOnlyLayout } from "../../../components/layout/guest-only-layout";
+
+export default function LoginLayout({ children }: { children: ReactNode }) {
+  return <GuestOnlyLayout>{children}</GuestOnlyLayout>;
+}
